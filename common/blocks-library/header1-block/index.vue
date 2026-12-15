@@ -1,7 +1,7 @@
   <i18n>
     {
       "eng": {
-        "headerText": "This is Header One test"
+        "headerText": "This is Header new"
       }
     }
   </i18n>
