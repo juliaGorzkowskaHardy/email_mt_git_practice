@@ -1,0 +1,12 @@
+{
+   "name": "body1-block",
+   "id": "c759184e-56c9-4605-aec6-1b16dfe28e2c",
+   "localization": {
+      "current": "eng",
+      "original": "",
+      "langs": [
+         "eng"
+      ]
+   },
+   "browserslist": ["last 2 versions"]
+}

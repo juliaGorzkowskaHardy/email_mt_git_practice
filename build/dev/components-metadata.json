@@ -1,0 +1,38 @@
+{
+  "wiz-agenda": {},
+  "wiz-block": {},
+  "wiz-button": {
+    "componentType": "button"
+  },
+  "wiz-calendar": {},
+  "wiz-card": {},
+  "wiz-divider": {},
+  "wiz-image": {
+    "componentType": "image"
+  },
+  "wiz-layout": {},
+  "wiz-link": {},
+  "wiz-link-wrapper": {},
+  "wiz-references": {
+    "componentType": "references"
+  },
+  "wiz-social-follow-icons": {},
+  "wiz-text": {
+    "componentType": "text"
+  },
+  "wiz-title": {
+    "componentType": "text"
+  },
+  "wiz-video": {
+    "componentType": "video"
+  },
+  "wiz-grid": {
+    "omnichannel": true
+  },
+  "wiz-grid-area": {
+    "omnichannel": true
+  },
+  "section": {
+    "componentType": "section"
+  }
+}

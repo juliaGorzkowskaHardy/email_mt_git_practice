@@ -1,0 +1,12 @@
+{
+   "name": "header1-block",
+   "id": "c34d157c-5a1d-48e3-b7c1-ab04e271d34f",
+   "localization": {
+      "current": "eng",
+      "original": "",
+      "langs": [
+         "eng"
+      ]
+   },
+   "browserslist": ["last 2 versions"]
+}

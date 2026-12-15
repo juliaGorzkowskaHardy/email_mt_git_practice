@@ -1,0 +1,36 @@
+{
+  "textStyles": {
+    "heading1": {
+      "name": "Heading 1",
+      "tag": "h1"
+    },
+    "heading2": {
+      "name": "Heading 2",
+      "tag": "h2"
+    },
+    "heading3": {
+      "name": "Heading 3",
+      "tag": "h3"
+    },
+    "heading4": {
+      "name": "Heading 4",
+      "tag": "h4"
+    },
+    "heading5": {
+      "name": "Heading 5",
+      "tag": "h5"
+    },
+    "heading6": {
+      "name": "Heading 6",
+      "tag": "h6"
+    },
+    "paragraph": {
+      "name": "Paragraph",
+      "tag": "p"
+    },
+    "body": {
+      "name": "Body",
+      "tag": "div"
+    }
+  }
+}

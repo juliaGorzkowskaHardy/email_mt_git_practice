@@ -1,0 +1,28 @@
+@import "../../node_modules/@email/general-css/dist/main.css";
+
+.wiz-button.color-button {
+  border-radius: 0;
+}
+.wiz-button.color-button td {
+  width: 135px;
+}
+.wiz-title .title-text a{
+  display: block;
+}
+@media screen and (max-width: 480px), screen and (max-width: 480px) and (min-width: 1px){
+  table div, b, table a, .text span, .title-text span, .button-text span, .wiz-link span{
+    font-size: 13px !important;
+  }
+  .header .wiz-divider{
+		width: 100% !important;
+  }
+  .root {
+    width: 100% !important;
+    min-width: 100% !important;
+  }
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  padding: 0;
+}

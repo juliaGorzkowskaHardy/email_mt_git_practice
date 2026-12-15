@@ -1,0 +1,15 @@
+{
+  "name": "header1-block",
+  "version": "0.0.1",
+  "description": "Block",
+  "main": "./index.vue",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {},
+  "overrides": {
+    "vue": "~2.6.14"
+  }
+}

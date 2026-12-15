@@ -1,0 +1,7 @@
+$font-family: "Arial", sans-serif !default;
+$mainBgColor: #cf5555 !default;
+$contentBgColor: #c77979 !default;
+:export {
+    mainBgColor: $mainBgColor;
+    contentBgColor: $contentBgColor;
+}

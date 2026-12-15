@@ -1,0 +1,99 @@
+/* Arial */
+
+@font-face {
+    font-family: Arial;
+    src: url('../media/fonts/Arial.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: Arial;
+    src: url('../media/fonts/arial_italic.ttf') format('truetype');
+    font-style: italic;
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: Arial;
+    src: url('../media/fonts/arial_bold.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: Arial;
+    src: url('../media/fonts/arial_bold_italic.ttf') format('truetype');
+    font-style: italic;
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: GothamPro;
+    src: url('../media/fonts/GothamPro-Bold.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: Aeonik;
+    src: url('../media/fonts/Aeonik-Bold.otf') format('opentype');
+    font-style: normal;
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: Aeonik;
+    src: url('../media/fonts/Aeonik-Light.otf') format('opentype');
+    font-style: normal;
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: BayerSans;
+    src: url('../media/fonts/BayerSansRegular.otf') format('opentype');
+    font-style: normal;
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: BayerSans;
+    src: url('../media/fonts/BayerSansBold.otf') format('opentype');
+    font-style: normal;
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: BayerSans;
+    src: url('../media/fonts/BayerSansItalic.ttf') format('truetype');
+    font-style: italic;
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: HelveticaNeueLTPro;
+    src: url('../media/fonts/HelveticaNeueLTPro-Roman.otf') format('opentype');
+    font-style: normal;
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: HelveticaNeueLTPro;
+    src: url('../media/fonts/HelveticaNeueLTPro-It.otf') format('opentype');
+    font-style: italic;
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: HelveticaNeueLTPro;
+    src: url('../media/fonts/HelveticaNeueLTPro-Bd.otf') format('opentype');
+    font-style: normal;
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: HelveticaNeueLTPro;
+    src: url('../media/fonts/HelveticaNeueLTPro-BdIt.otf') format('opentype');
+    font-style: italic;
+    font-weight: 700;
+}

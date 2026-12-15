@@ -1,0 +1,25 @@
+{
+   "name": "email_master_template_j_gorzkowska",
+   "id": "dd2aae95-0607-4280-9dac-aecf33973ae6",
+   "localization": {
+      "current": "eng",
+      "original": "",
+      "langs": [
+         "eng"
+      ]
+   },
+   "browserslist": ["last 2 versions"],
+   "theme": {
+      "current": "theme1",
+      "default": "theme1"
+   },
+     "screenshoter": {
+    "icons": {
+      "blocks": {
+        "enabled": true,
+        "mode": "view",
+        "width": "700px"
+      }
+    }
+  }
+}

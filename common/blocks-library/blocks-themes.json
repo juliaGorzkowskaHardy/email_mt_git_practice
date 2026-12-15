@@ -1,0 +1,62 @@
+{
+    "themes": {
+        "theme1": {
+            "blocks": [
+                {
+                    "id": "header1-block",
+                    "name": "Header 1"
+                },
+                                {
+                    "id": "header2-block",
+                    "name": "Header 2"
+                },
+                {
+                    "id": "footer-block",
+                    "name": "Default Footer"
+                },
+                {
+                    "id": "body1-block",
+                    "name": "Body Block 1"
+                },
+                {
+                    "id": "body2-block",
+                    "name": "Body Block 2"
+                }
+            ],
+            "defaultBlocks": [
+                "header1-block",
+                "body1-block",
+                "footer-block"
+            ]
+        },
+        "theme2": {
+            "blocks": [
+                {
+                    "id": "header2-block",
+                    "name": "Header 2"
+                },
+                                {
+                    "id": "header1-block",
+                    "name": "Header 1"
+                },
+                {
+                    "id": "footer-block",
+                    "name": "Default Footer"
+                },
+                {
+                    "id": "body1-block",
+                    "name": "Body Block 1"
+                },
+                {
+                    "id": "body2-block",
+                    "name": "Body Block 2"
+                }
+            ],
+                        "defaultBlocks": [
+                "header2-block",
+                "body1-block",
+                "footer-block"
+            ]
+        }
+    }
+}

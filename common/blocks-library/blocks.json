@@ -1,0 +1,57 @@
+{
+    "filters": [
+        {
+            "id": "Blocks",
+            "field": "filters",
+            "name": "Blocks"
+        },
+        {
+            "id": "group1",
+            "field": "groups",
+            "name": "Header"
+        },
+        {
+            "id": "group2",
+            "field": "groups",
+            "name": "Body"
+        },
+        {
+            "id": "group3",
+            "field": "groups",
+            "name": "Footer"
+        }
+    ],
+    "components": [
+        {
+            "id": "header1-block",
+            "filters": "Blocks",
+            "group": "group1"
+        },
+        {
+            "id": "header2-block",
+            "filters": "Blocks",
+            "group": "group1"
+        },
+        {
+            "id": "body1-block",
+            "filters": "Blocks",
+            "group": "group2"
+        },
+        {
+            "id": "body2-block",
+            "filters": "Blocks",
+            "group": "group2",
+            "countries": {
+                "include": [
+                    "Japan"
+                ],
+                "exclude": []
+            }
+        },
+        {
+            "id": "footer-block",
+            "filters": "Blocks",
+            "group": "group3"
+        }
+    ]
+}

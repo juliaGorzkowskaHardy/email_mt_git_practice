@@ -1,0 +1,12 @@
+{
+   "name": "footer-block",
+   "id": "d2d91131-fffe-46e2-85b1-d73bd4e1a920",
+   "localization": {
+      "current": "eng",
+      "original": "",
+      "langs": [
+         "eng"
+      ]
+   },
+   "browserslist": ["last 2 versions"]
+}
